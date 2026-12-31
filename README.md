@@ -3,7 +3,7 @@
 Étudiant ingénieur en informatique (3ᵉ année) à l'**École nationale Supérieure d'Informatique (ESI), Alger**.
 Développeur **backend / full-stack**, surtout Node.js, TypeScript et React.
 
-🔎 **Je cherche un stage pratique de 4 à 6 semaines**, sur place ou en télétravail.
+💡 J'aime concevoir des API REST propres et sécurisées, et je construis des applications complètes, du backend au mobile.
 
 ---
 
