@@ -55,10 +55,10 @@ Suivi des véhicules d'une cité : PWA transformée en application mobile.
 </td>
 <td width="50%" valign="top">
 
-### Suivi Visiteurs
-Gestion des visiteurs d'une résidence : un backend, deux applications Android et un contrat d'API OpenAPI commun.
+### [Suivi Visiteurs](https://github.com/aymenebk/visiteurs-residence)
+Gestion des visiteurs d'une résidence : API Fastify, deux applications Android (OCR des plaques, mode hors ligne) et un contrat OpenAPI commun.
 
-`TypeScript` `Node.js` `Android` `OpenAPI`
+`TypeScript` `Fastify` `PostgreSQL` `Expo`
 
 </td>
 </tr>
