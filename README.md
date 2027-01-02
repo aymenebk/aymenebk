@@ -29,10 +29,10 @@ J'aime concevoir des **API REST propres et sécurisées**, et je construis des a
 <tr>
 <td width="50%" valign="top">
 
-### [BookIt API](https://github.com/aymenebk/coach-booking-api)
-API REST de réservation de coachs sportifs : auth JWT avec rôles, créneaux sans conflit, paiements Stripe, e-mails automatiques.
+### BookIt : [API](https://github.com/aymenebk/coach-booking-api) + [Web](https://github.com/aymenebk/bookit-web)
+Plateforme de réservation de coachs sportifs. API REST (auth JWT, réservations atomiques, Stripe, 32 tests, Docker, CI) et front-end Next.js (catalogue, réservation, espace coach).
 
-`Node.js` `Express` `MongoDB` `Stripe`
+`Node.js` `Express` `MongoDB` `Next.js` `TypeScript`
 
 </td>
 <td width="50%" valign="top">
